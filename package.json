@@ -1,0 +1,16 @@
+{
+  "name": "tangchi-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "6-digit room UDP relay over WebSocket for WorstClassEver LAN play",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
